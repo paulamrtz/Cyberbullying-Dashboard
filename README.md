@@ -1,5 +1,12 @@
 # 📊 Dashboard de Análisis de Ciberbullying
 ### Panel Interactivo en Power BI — Estudiantes Adolescentes
+---
+
+## 🖼️ Vista Previa
+
+**Dashboard completo:**
+
+![Dashboard](preview1.png)
 
 ---
 
@@ -64,14 +71,6 @@ Bullying_Verbal = CALCULATE(COUNTROWS(variables), variables[Bully_Victima_Verbal
 - 👩 **Las mujeres son más víctimas** de ciberbullying que los hombres
 - 🗣️ **El bullying verbal es el más común** con 133 víctimas, seguido del físico (66) y el ciberbullying (55)
 - 🍺 **Los agresores tienen mayor relación con el consumo de alcohol** comparado con no agresores
-
----
-
-## 🖼️ Vista Previa
-
-**Dashboard completo:**
-
-![Dashboard](preview1.png)
 
 ---
 
